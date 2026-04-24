@@ -74,7 +74,7 @@ PORT=5000
 NODE_ENV=development
 
 # Database
-MONGO_URI=mongodb://127.0.0.1:27017/planpay
+MONGO_URI=mongodb://your_localhost/planpay
 
 # JWT Configuration
 JWT_SECRET=your_super_secret_jwt_key_here
